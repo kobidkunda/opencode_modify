@@ -1,0 +1,18 @@
+{
+    "name": "opencode-monitor",
+    "version": "1.0.0",
+    "description": "Multi-project OpenCode SSE session monitor",
+    "main": "opencode-monitor.js",
+    "scripts": {
+        "start": "node opencode-monitor.js",
+        "test": "node -e \"console.log('SSE test:', require('./opencode-monitor.js').testConnection ? 'Available' : 'Not available')\""
+    },
+    "dependencies": {
+        "eventsource": "^2.0.2",
+        "axios": "^1.6.0",
+        "dotenv": "^16.3.1"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}
